@@ -14,13 +14,20 @@
 <nav id="links"><a href="#about">Возможности</a><a href="#search">Статьи</a><a href="#install">Установка</a><a href="#help">Вопросы</a></nav>
 <button class="down slim"><svg><use href="#save"/></svg> Скачать</button><button id="burger" aria-controls="links" aria-expanded="false" aria-label="Меню">☰</button></div></header>
 <main id="start"><section class="hero"><div class="art"><div id="live"></div></div><div class="wrap intro">
-<div class="eyebrow"><span></span> ДЛЯ ГОССТРУКТУР RMRP</div>
+<div class="eyebrow"><span></span> RMRP  /  1.1 PREMIUM</div>
 <h1>LAW TIP<span>.</span></h1>
 <p>Памятка по законам RMRP. Ищите статьи голосом и открывайте нужный кодекс одной клавишей.</p>
-<div class="actions"><button class="down primary"><svg><use href="#win"/></svg> Скачать для Windows</button><a class="guide" href="#install"><svg><use href="#book"/></svg>Как установить</a></div>
-<div class="meta">Версия 1.0.1 <b>·</b> Windows 10/11 x64 <b>·</b> 137 МиБ</div>
+<div class="actions"><button class="down primary"><svg><use href="#win"/></svg> Скачать 1.0.1</button><a class="guide" href="#premium"><svg><use href="#book"/></svg>Попробовать 1.1</a></div>
+<div class="meta">На GitHub — 1.0.1 <b>·</b> Windows 10/11 x64 <b>·</b> 137 МиБ</div>
 <button id="explore"><svg><use href="#cube"/></svg> Вращать в 3D</button>
 </div></section>
+<style>
+#premium{display:grid;grid-template-columns:1fr 1.2fr;gap:5%;align-items:center;padding:64px 0;scroll-margin-top:70px}#premium h2{font-size:clamp(28px,4vw,48px);line-height:1.13;margin:20px 0}#premium label{display:flex;justify-content:space-between;margin:18px 0;gap:12px}#premium input{width:48%;accent-color:#aecdfa;padding:0}#desk{background:linear-gradient(125deg,#29405d70,#070c1866),url(hero.webp) center/cover;padding:clamp(12px,3vw,48px);border-radius:24px}#sheet{background:rgba(9,15,24,.87);border:1px solid #ffffff44;border-radius:16px;padding:24px;min-height:235px;text-shadow:0 2px 4px #000}#sheet strong{color:#abd2ff}#sheet p{color:white;line-height:1.6;border-top:1px solid #ffffff44;padding-top:14px}#desk footer{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border:none;color:white}#desk button{background:#152235;color:white;border:1px solid #ffffff42;padding:10px 18px;border-radius:12px}@media(max-width:760px){#premium{display:block;padding:28px 0}}
+</style>
+<div id="premium" class="wrap"><div><div class="eyebrow">01 / ПРЕДПРОСМОТР 1.1</div><h2>Памятка под ваш экран</h2><p>Полистайте три примера и уберите фон до нуля. Буквы останутся яркими. В редакторе Windows можно ещё двигать блоки и добавлять свои заметки.</p>
+<label>Плотность фона<input id="bg11" type="range" value="87"></label><label>Яркость текста<input id="fg11" type="range" value="100"></label><a href="https://forum.rmrp.ru/forums/laws/">Сверить с форумом RMRP ↗</a></div>
+<div id="desk"><div id="sheet"><div id="ink11" aria-live="polite"><strong></strong><p></p></div></div><footer><button aria-label="Назад">←</button><span></span><button aria-label="Вперёд">→</button></footer></div></div>
+<script>(()=>{let i=0;const at=s=>document.querySelector(s),pages=[['ПК · 8–9 / Звонок','Один звонок до двух минут. Время идёт с освобождения одной руки, даже если задержанный ещё не набрал номер.'],['ПК · 8–9 / Защитник','Задержанный сам вызывает адвоката. После сообщения о вызове приостановите действия до его прибытия, максимум на пять минут.'],['Личная заметка / Пример','Перед сменой проверьте микрофон и сочетания клавиш. Добавьте часто нужные статьи в избранное.']];function draw(){at('#ink11 strong').textContent=pages[i][0];at('#ink11 p').textContent=pages[i][1];at('#desk footer span').textContent=(i+1)+' / 3'}document.querySelectorAll('#desk button').forEach((b,j)=>b.onclick=()=>{i=(i+(j?1:2))%3;draw()});at('#bg11').oninput=e=>at('#sheet').style.background='rgba(9,15,24,'+e.target.value/100+')';at('#fg11').oninput=e=>at('#ink11').style.opacity=e.target.value/100;draw()})()</script>
 <div class="wrap strip" id="about">
 <article><svg><use href="#book"/></svg><div><h3>Офлайн-база</h3><p>1 282 номера статей и 101 краткое пояснение из 31 темы форума.</p></div></article>
 <article><svg><use href="#mic"/></svg><div><h3>Голосовой поиск</h3><p>Нажмите кнопку и задайте вопрос. Запись обрабатывается на вашем ПК.</p></div></article>
