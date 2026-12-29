@@ -3,34 +3,13 @@ const menu=$('#links'),burger=$('#burger');
 function toggle(v){menu.classList.toggle('open',v);burger.setAttribute('aria-expanded',v);burger.textContent=v?'×':'☰'}
 burger.onclick=()=>toggle(!menu.classList.contains('open'));menu.onclick=()=>toggle(false);
 const dialog=$('#download'),start=$('#get'),statusText=$('#status'),progress=$('progress'),save=$('#saveAs');
-let controller;
+const releaseURL='https://github.com/eyakat/law-tip/releases/download/v1.0.1-beta/LAW-TIP-1.0.1-Windows-x64.zip';
 all('.down').forEach(b=>b.onclick=()=>{toggle(false);dialog.showModal()});
-dialog.onclose=()=>{controller?.abort()};
-start.onclick=async()=>{
- if(controller){controller.abort();return}
- const task=controller=new AbortController(),parts=[];progress.hidden=false;progress.value=0;start.textContent='Отменить';
- let count=0;
- try{
- for(let i=0;i<12;i++){
- let data;
- for(let retry=0;retry<3;retry++){
- try{
- const res=await fetch('./dl/part'+String(i).padStart(2,'0'),{signal:task.signal,cache:retry?'reload':'default'});
- if(!res.ok)throw Error();data=await res.arrayBuffer();if(data.byteLength!==(i===11?5458323:12582912))throw Error();break
- }catch(e){if(task.signal.aborted||retry===2)throw e;await new Promise(r=>setTimeout(r,700))}
- }
- parts.push(data);count+=data.byteLength;progress.value=count/143870355*100;
- statusText.textContent='Получено '+Math.floor(count/1048576)+' из 137 МиБ';
- }
- statusText.textContent='Проверяем целостность ZIP…';
- const blob=new Blob(parts,{type:'application/zip'});parts.length=0;
- const digest=await crypto.subtle.digest('SHA-256',await blob.arrayBuffer());
- if(task.signal.aborted)throw Error();
- if(Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')!=='19ad2d479afb7f9d2071196a63a8ecef3c7ea5ffc5b4571a0e0c0dd1339a09a1')throw Error('sha');
- save.href=URL.createObjectURL(blob);save.hidden=false;start.hidden=true;start.style.display='none';
- statusText.textContent='Проверка пройдена. Если загрузка не началась, сохраните ZIP вручную.';save.click();
- }catch(e){statusText.textContent=task.signal.aborted?'Загрузка отменена.':e.message==='sha'?'Контрольная сумма не совпала. Архив не сохранён.':'Не удалось получить архив. Проверьте соединение и повторите загрузку.';start.textContent='Попробовать снова'}
- finally{progress.hidden=true;controller=null}
+save.href=releaseURL;
+start.onclick=()=>{
+ statusText.textContent='Загрузка с GitHub. Если она не началась, нажмите «Сохранить ZIP».';
+ save.hidden=false;
+ window.location.assign(releaseURL);
 };
 let laws=[];const input=$('#query'),out=$('#result');
 function render(){
