@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#060b13">
+<title>LAW TIP — памятка для госструктур RMRP</title><link rel="icon" href="LT.ico"><link rel="preload" href="manrope.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css">
+<meta name="description" content="Бесплатная памятка по игровым законам RMRP для Windows. Попробуйте поиск по статьям, скачайте LAW TIP и настройте горячие клавиши."></head>
+<body><svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<symbol id="win" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M2 3.9 10.6 2.7V11H2zM12.1 2.5 22 1V11h-9.9zM2 12.5h8.6V21L2 19.8zM12.1 12.5H22V23l-9.9-1.6z"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 22 7.5V17L12 22 2 17V7.5zM2 7.5l10 5 10-5M12 12.5V22M7 5l10 5"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 11a7 7 0 1 0 14 0M12 18v4M9 22h6"/></symbol>
+<symbol id="keys" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M8 16h8M5 9h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1M5 12h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 16v4q0 1 2 1h14q2 0 2-1v-4"/></symbol></svg>
+<header><div class="wrap bar"><a href="#start" class="brand"><img width="44" height="44" src="lt.webp" alt="">LAW TIP</a>
+<nav id="links"><a href="#about">Возможности</a><a href="#search">Статьи</a><a href="#install">Установка</a><a href="#help">Вопросы</a></nav>
+<button class="down slim"><svg><use href="#save"/></svg> Скачать</button><button id="burger" aria-controls="links" aria-expanded="false" aria-label="Меню">☰</button></div></header>
+<main id="start"><section class="hero"><div class="art"><div id="live"></div></div><div class="wrap intro">
+<div class="eyebrow"><span></span> ДЛЯ ГОССТРУКТУР RMRP</div>
+<h1>LAW TIP<span>.</span></h1>
+<p>Памятка по законам RMRP. Ищите статьи голосом и открывайте нужный кодекс одной клавишей.</p>
+<div class="actions"><button class="down primary"><svg><use href="#win"/></svg> Скачать для Windows</button><a class="guide" href="#install"><svg><use href="#book"/></svg>Как установить</a></div>
+<div class="meta">Версия 1.0.1 <b>·</b> Windows 10/11 x64 <b>·</b> 137 МиБ</div>
+<button id="explore"><svg><use href="#cube"/></svg> Вращать в 3D</button>
+</div></section>
+<div class="wrap strip" id="about">
+<article><svg><use href="#book"/></svg><div><h3>Офлайн-база</h3><p>1 282 номера статей и 101 краткое пояснение из 31 темы форума.</p></div></article>
+<article><svg><use href="#mic"/></svg><div><h3>Голосовой поиск</h3><p>Нажмите кнопку и задайте вопрос. Запись обрабатывается на вашем ПК.</p></div></article>
+<article><svg><use href="#keys"/></svg><div><h3>Горячие клавиши</h3><p>Назначьте сочетания для кодексов, избранного и своих фраз.</p></div></article>
+</div>
+<section class="wrap block split" id="search"><div><div class="eyebrow"><span></span> ДЕМО ПОИСКА</div><h2>Попробуйте <br>найти статью</h2><p>Начните с пары слов или введите номер. Здесь доступна 101 карточка с пояснениями из версии 1.0.1.</p><p class="note">Снимок от 29 декабря 2026 года. Уточняйте условия и исключения в <a href="https://forum.rmrp.ru/forums/laws/" target="_blank" rel="noopener">официальной теме RMRP</a>.</p></div>
+<div class="demo"><label><svg><use href="#find"/></svg><input id="query" type="search" aria-label="Поиск по статье" placeholder="Например, ПК 7" value="ПК 7"></label><div class="examples"><button>ПК 7</button><button>Кража</button><button>КоАП 9.45</button><button>Жетон</button></div><div id="result" aria-live="polite">Загрузка статей…</div></div></section>
+<section class="wrap workshop"><div><div class="eyebrow"><span></span> БЫСТРЫЙ ДОСТУП</div><h2>Одно сочетание</h2><p>Попробуйте нажать на объёмные клавиши. В приложении вы сами выбираете сочетание для каждого раздела.</p></div><div class="keyboard"><button id="caps" aria-label="Пример горячих клавиш"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>K</kbd></button><div id="sample" aria-live="polite">Показать пример памятки</div></div></section><section class="tint" id="install"><div class="wrap split block"><div><div class="eyebrow"><span></span> ПЕРВЫЙ ЗАПУСК</div><h2>Как установить <br>LAW TIP</h2><p>Приложение бесплатно. Регистрация не нужна, русская голосовая модель уже в архиве.</p><button class="down primary"><svg><use href="#win"/></svg> Скачать для Windows</button></div>
+<ol><li><h3>Распакуйте ZIP</h3><p>В проводнике Windows нажмите «Извлечь всё». Сохраните все файлы вместе.</p></li><li><h3>Запустите Setup.exe</h3><p>Выберите пустую папку. По умолчанию это «Загрузки → LAW TIP». Для запуска без установки откройте LawTip.exe.</p></li><li><h3>Настройте памятку</h3><p>Укажите сервер и выберите «Настроить по шагам». Для быстрого старта нажмите «Открыть памятку». Клавиша Esc скроет панель.</p></li></ol></div></section>
+<section class="wrap block split" id="help"><div><div class="eyebrow"><span></span> ПОМОЩЬ</div><h2>Частые вопросы</h2></div>
+<div class="faq">
+<details><summary>Можно пользоваться в игре?</summary><p>LAW TIP — независимый проект. Приложение открывает отдельное окно Windows, копирует шаблоны в буфер и не отправляет их в игру. Разрешение администрации не подтверждено. До использования уточните его на своём сервере и прочитайте <a href="https://forum.rmrp.ru/threads/pravila-proekta.42266/">правила проекта</a>.</p></details>
+<details><summary>Насколько актуальна база?</summary><p>Включён общий раздел законодательства. Специальных норм по серверам нет. Для 101 статьи есть пояснения, для остальных 1 181 — указатель. Полная сверка редакций не завершена. Ссылка в карточке ведёт на форум.</p></details>
+<details><summary>Что нового в версии 1.0.1?</summary><p>Появились компактное окно, поиск с закреплённой строкой и быстрый переход между кодексами. Добавлено 61 пояснение, включая недостающие статьи главы 9 КоАП. Канал автоматического обновления пока не подключён.</p></details>
+<details><summary>Что делать, если нет звука?</summary><p>Откройте «Окно → Проверить ПК». Проверьте микрофон, наушники и доступ к записи в Windows. Для озвучивания нужен установленный русский голос SAPI. Текстовый поиск работает и без него.</p></details>
+<details><summary>Какие есть ограничения?</summary><p>Это предварительная сборка для Windows x64. Проверены поиск и целостность архива. Запуск на Windows 10 и 11 пока не подтверждён. Файлы EXE без цифровой подписи. Не отключайте защиту компьютера ради установки.</p></details>
+</div></section></main>
+<footer><div class="wrap bar"><a class="brand" href="#start"><img width="36" height="36" src="lt.webp" alt="">LAW TIP</a><span>Владислав Бортников · RMRP Тверской</span><button id="share">Скопировать ссылку</button></div></footer>
+<dialog id="download"><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form><div class="eyebrow">LAW TIP 1.0.1</div><h3>Скачать для Windows</h3><p>ZIP · 137 МиБ · Windows 10/11 x64</p><p>Предварительная сборка без цифровой подписи. Запуск на реальном ПК пока не проверен. Не отключайте защиту Windows.</p><progress hidden max="100"></progress><p id="status" role="status">Браузер проверит SHA-256 перед сохранением.</p><button id="get" class="primary">Начать загрузку</button><a id="saveAs" hidden download="LAW-TIP-1.0.1-Windows-x64.zip">Сохранить ZIP</a></dialog>
+<dialog id="model"><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form><div class="eyebrow">ВЕСЫ ПРАВОСУДИЯ</div><div id="scene"></div><div class="modelTools"><span id="tips">Вращайте мышью или пальцем</span><button id="motion">Пауза</button></div></dialog>
+<script src="app.js" defer></script></body></html>
