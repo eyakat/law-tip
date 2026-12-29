@@ -3,7 +3,7 @@ const menu=$('#links'),burger=$('#burger');
 function toggle(v){menu.classList.toggle('open',v);burger.setAttribute('aria-expanded',v);burger.textContent=v?'×':'☰'}
 burger.onclick=()=>toggle(!menu.classList.contains('open'));menu.onclick=()=>toggle(false);
 const dialog=$('#download'),start=$('#get'),statusText=$('#status'),progress=$('progress'),save=$('#saveAs');
-const releaseURL='https://github.com/eyakat/law-tip/releases/download/v1.0.1-beta/LAW-TIP-1.0.1-Windows-x64.zip';
+const releaseURL='https://github.com/eyakat/law-tip/releases/download/v1.1.0-beta/LAW-TIP-1.1-Premium-Windows-x64.zip';
 all('.down').forEach(b=>b.onclick=()=>{toggle(false);dialog.showModal()});
 save.href=releaseURL;
 start.onclick=()=>{
